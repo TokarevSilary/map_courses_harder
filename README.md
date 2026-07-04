@@ -1,0 +1,1 @@
+![icon of test](https://github.com/TokarevSilary//map_courses_harder/actions/workflows/ci.yml/badge.svg)
